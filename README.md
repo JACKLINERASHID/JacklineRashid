@@ -1,4 +1,6 @@
-## Hi there 👋
+# Hi, I'M @JacklineRashid
+🌱 I’m currently learning Git and Github
+
 
 <!--
 **JACKLINERASHID/JacklineRashid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
